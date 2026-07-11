@@ -592,6 +592,23 @@ p {
   max-width: 900px;
 }
 
+.equipment-intro + .equipment-grid {
+  margin-top: 18px;
+}
+
+.facility-photo-section {
+  padding-top: 0;
+}
+
+.facility-photo-section img {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
 .equipment-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
